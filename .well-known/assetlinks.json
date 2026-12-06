@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.mywealth.app",
+      "sha256_cert_fingerprints": [
+        "FF:CA:8D:6F:08:27:77:34:09:31:AA:78:54:D2:47:42:B3:6A:8A:89:70:33:14:52:E9:90:48:C7:F6:08:B8:53",
+        "4D:B3:2C:87:C6:C8:74:0A:80:4D:9C:FE:0F:9E:DB:83:C4:B0:F6:E5:F4:CB:4A:E9:49:4C:93:EF:F4:C5:98:43"
+      ]
+    }
+  }
+]
